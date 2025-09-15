@@ -1,16 +1,6 @@
 # prakmobilem3
 
-A new Flutter project.
+### MODUL III - Pengaturan Layout Row dan Column di Flutter
 
-## Getting Started
+Penggunaan widget row dan column dapat divariasikan mengunakan MainAxisAlignment, MainAxisSize dan CrossAxisAlignment untuk mendapatkan pengaturan layout sesuai dengan desain UI yang kita inginkan. Penggunaan widget icon juga menambah kemenarikan dan variasi desain agar tidak monoton. Dengan mempelajari pengaturan ini, kita dapat membantu menyusun layout agar lebih rapi, fleksibel, dan responsif.
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
